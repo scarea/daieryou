@@ -15,8 +15,8 @@
     inset 0 0 0 1px rgba(170, 140, 80, 0.5),
     inset 0 2px 0 rgba(255, 255, 255, 0.9),
     0 calc(var(--d) * 0.45) 0 #f4ead2,
-    0 var(--d) 0 #17966a,
-    0 calc(var(--d) + 1px) 0 #0a5a3e,
+    0 var(--d) 0 #8e9c83,
+    0 calc(var(--d) + 1px) 0 #6b7a63,
     0 calc(var(--d) + 4px) calc(var(--d) + 3px) rgba(0, 0, 0, 0.45);
   vertical-align: top;
 }
@@ -31,7 +31,7 @@
     radial-gradient(circle at 50% 50%, rgba(255, 240, 180, 0.35) 0 18%, transparent 19%),
     repeating-linear-gradient(45deg, rgba(255, 240, 180, 0.2) 0 1px, transparent 1px 6px),
     repeating-linear-gradient(-45deg, rgba(255, 240, 180, 0.2) 0 1px, transparent 1px 6px),
-    linear-gradient(160deg, #22b384 0%, #128a62 55%, #0a5a3e 100%);
+    linear-gradient(160deg, #22b384 0%, #128a62 55%, #6b7a63 100%);
   box-shadow:
     inset 0 0 0 1px rgba(255, 240, 180, 0.55),
     inset 0 0 0 3px rgba(8, 70, 48, 0.6),
@@ -146,7 +146,7 @@
 
 .mj-river { position: absolute; display: flex; flex-wrap: wrap; align-content: flex-start; gap: 0; }
 .mj-river .mj-tile { animation: river-in 0.26s cubic-bezier(0.2, 1.4, 0.4, 1) both; margin-bottom: 4px; }
-.mj-river .mj-tile.last { box-shadow: inset 0 0 0 2px var(--gold-1), 0 0 0 2px #ff5a5f, 0 0 18px 4px rgba(255, 90, 95, 0.75), 0 3px 0 #17966a; z-index: 2; }
+.mj-river .mj-tile.last { box-shadow: inset 0 0 0 2px var(--gold-1), 0 0 0 2px #ff5a5f, 0 0 18px 4px rgba(255, 90, 95, 0.75), 0 3px 0 #8e9c83; z-index: 2; }
 .mj-river .mj-tile.last::after {
   content: '';
   position: absolute;
@@ -235,7 +235,7 @@
 .mj-hand-tile.live { cursor: pointer; }
 .mj-hand-tile.live:hover { transform: translateY(-9px); }
 .mj-hand-tile.selected { transform: translateY(-24px) !important; }
-.mj-hand-tile.selected .mj-tile { box-shadow: inset 0 0 0 2px var(--gold-2), 0 2.7px 0 #f4ead2, 0 6px 0 #17966a, 0 0 26px 6px rgba(255, 210, 110, 0.9); }
+.mj-hand-tile.selected .mj-tile { box-shadow: inset 0 0 0 2px var(--gold-2), 0 2.7px 0 #f4ead2, 0 6px 0 #8e9c83, 0 0 26px 6px rgba(255, 210, 110, 0.9); }
 .mj-hand-tile.blocked { filter: brightness(0.6); }
 .mj-hand-tile.best::after {
   content: '';
@@ -403,7 +403,7 @@
 .mj-bird { display: flex; align-items: center; gap: 30px; height: 132px; }
 .mj-bird-tile { display: grid; justify-items: center; gap: 12px; }
 .mj-bird-tile small { font-family: var(--font-kai); font-size: 15px; letter-spacing: 4px; color: var(--gold-2); }
-.mj-bird-tile.open .mj-tile { animation: bird-flip 0.5s cubic-bezier(0.2, 1.5, 0.4, 1) both; box-shadow: inset 0 0 0 2px var(--gold-2), 0 8px 0 #17966a, 0 0 40px 10px rgba(255, 210, 110, 0.8); }
+.mj-bird-tile.open .mj-tile { animation: bird-flip 0.5s cubic-bezier(0.2, 1.5, 0.4, 1) both; box-shadow: inset 0 0 0 2px var(--gold-2), 0 8px 0 #8e9c83, 0 0 40px 10px rgba(255, 210, 110, 0.8); }
 @keyframes bird-flip { from { transform: rotateY(90deg) scale(1.3); } }
 .mj-bird-math { display: flex; align-items: center; gap: 16px; animation: rise 0.4s ease both; }
 .mj-bird-math > span { display: grid; justify-items: center; min-width: 76px; padding: 8px 14px; border-radius: 12px; background: rgba(0, 0, 0, 0.4); border: 1px solid rgba(219, 167, 67, 0.45); }
@@ -445,9 +445,9 @@
 .mj-review-turn { width: 30px; flex: none; text-align: center; font-size: 15px; color: rgba(255, 236, 190, 0.55); }
 .mj-review-row.claim .mj-review-turn { font-size: 12px; font-family: var(--font-kai); }
 .mj-review-hand { display: flex; align-items: flex-end; flex: none; padding: 4px 0 6px; }
-.mj-review-hand .mj-tile.played { transform: translateY(-7px); box-shadow: inset 0 0 0 2px #ef4444, 0 2px 0 #17966a, 0 0 10px rgba(239, 68, 68, 0.8); }
-.mj-review-hand .mj-tile.better { box-shadow: inset 0 0 0 2px #4ade80, 0 2px 0 #17966a, 0 0 10px rgba(74, 222, 128, 0.8); }
-.mj-review-row.grade-best .mj-tile.played { box-shadow: inset 0 0 0 2px #4ade80, 0 2px 0 #17966a, 0 0 10px rgba(74, 222, 128, 0.7); }
+.mj-review-hand .mj-tile.played { transform: translateY(-7px); box-shadow: inset 0 0 0 2px #ef4444, 0 2px 0 #8e9c83, 0 0 10px rgba(239, 68, 68, 0.8); }
+.mj-review-hand .mj-tile.better { box-shadow: inset 0 0 0 2px #4ade80, 0 2px 0 #8e9c83, 0 0 10px rgba(74, 222, 128, 0.8); }
+.mj-review-row.grade-best .mj-tile.played { box-shadow: inset 0 0 0 2px #4ade80, 0 2px 0 #8e9c83, 0 0 10px rgba(74, 222, 128, 0.7); }
 .mj-review-text { flex: 1; min-width: 0; font-size: 14px; line-height: 1.5; color: rgba(255, 246, 210, 0.9); }
 .mj-review-text em { font-style: normal; font-weight: 900; color: var(--gold-2); font-size: 15px; }
 .mj-review-text small { margin-left: 6px; font-size: 12.5px; color: rgba(255, 236, 190, 0.6); }
@@ -502,16 +502,16 @@
   background:
     linear-gradient(140deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0) 34%),
     linear-gradient(320deg, rgba(150, 120, 60, 0.2) 0%, rgba(150, 120, 60, 0) 30%),
-    linear-gradient(180deg, #fffdf4 0%, #f8f1de 60%, #eadfc2 100%);
+    linear-gradient(180deg, #fffdf4 0%, #f5f2e8 60%, #e6e1d1 100%);
   box-shadow:
-    inset 0 0 0 1px rgba(160, 130, 70, 0.45),
+    inset 0 0 0 1px rgba(140, 136, 118, 0.55),
     inset 0 calc(var(--w) * 0.04) calc(var(--w) * 0.03) rgba(255, 255, 255, 0.95),
     inset 0 calc(var(--w) * -0.05) calc(var(--w) * 0.06) rgba(150, 118, 56, 0.28),
     /* 牌的厚度：一层象牙、一层翠绿牌底 */
-    0 calc(var(--d) * 0.42) 0 #f1e6ca,
-    0 calc(var(--d) * 0.5) 0 #cdbb8c,
-    0 var(--d) 0 #19a071,
-    0 calc(var(--d) + 1.5px) 0 #0a5a3e,
+    0 calc(var(--d) * 0.42) 0 #ece7d7,
+    0 calc(var(--d) * 0.5) 0 #c9c3ae,
+    0 var(--d) 0 #9aa88f,
+    0 calc(var(--d) + 1.5px) 0 #6b7a63,
     /* 落在桌面上的影子：方向随光源移动 */
     var(--sx) calc(var(--d) + var(--sy)) calc(var(--d) * 1.6 + 4px) rgba(0, 0, 0, 0.5);
   overflow: visible;
@@ -532,14 +532,14 @@
     radial-gradient(circle at 50% 46%, rgba(255, 244, 196, 0) 0 21%, rgba(255, 244, 196, 0.35) 22% 24%, rgba(255, 244, 196, 0) 25%),
     repeating-linear-gradient(45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 7px),
     repeating-linear-gradient(-45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 7px),
-    linear-gradient(150deg, #2cc496 0%, #149068 48%, #0a5a3e 100%);
+    linear-gradient(150deg, #b9c6ad 0%, #8a9a7f 48%, #6b7a63 100%);
   box-shadow:
     inset 0 0 0 1px rgba(255, 244, 196, 0.6),
     inset 0 0 0 calc(var(--w) * 0.07) rgba(8, 70, 48, 0.55),
     inset 0 calc(var(--w) * 0.05) calc(var(--w) * 0.05) rgba(255, 255, 255, 0.4),
     0 calc(var(--d) * 0.5) 0 #0d7250,
-    0 calc(var(--d) * 0.58) 0 #cdbb8c,
-    0 var(--d) 0 #f8f1de,
+    0 calc(var(--d) * 0.58) 0 #c9c3ae,
+    0 var(--d) 0 #f5f2e8,
     0 calc(var(--d) + 1.5px) 0 #c9b98f,
     var(--sx) calc(var(--d) + var(--sy)) calc(var(--d) * 1.6 + 4px) rgba(0, 0, 0, 0.5);
 }
@@ -598,8 +598,8 @@
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 -2px 3px rgba(0, 0, 0, 0.2), var(--sx) 6px 8px rgba(0, 0, 0, 0.5);
   animation: stand-in 0.35s ease both;
 }
-.mj-seat-left .mj-slab { background: linear-gradient(90deg, #0a5a3e 0%, #19a071 34%, #f1e6ca 36%, #fffdf4 100%); }
-.mj-seat-right .mj-slab { background: linear-gradient(270deg, #0a5a3e 0%, #19a071 34%, #f1e6ca 36%, #fffdf4 100%); }
+.mj-seat-left .mj-slab { background: linear-gradient(90deg, #6b7a63 0%, #9aa88f 34%, #ece7d7 36%, #fffdf4 100%); }
+.mj-seat-right .mj-slab { background: linear-gradient(270deg, #6b7a63 0%, #9aa88f 34%, #ece7d7 36%, #fffdf4 100%); }
 .mj-seat-left .mj-opp-hand, .mj-seat-right .mj-opp-hand { top: 196px; }
 .mj-seat-left .mj-opp-hand { left: 46px; }
 .mj-seat-right .mj-opp-hand { right: 46px; }
@@ -609,7 +609,7 @@
 
 /* 弃牌平躺在桌面上：刚打出的那张被光照亮 */
 .mj-river .mj-tile { transform: translateZ(1px); }
-.mj-river .mj-tile.last { box-shadow: inset 0 0 0 2px var(--gold-1), 0 0 0 2px #ff5a5f, 0 3px 0 #19a071, 0 0 22px 6px rgba(255, 110, 100, 0.8), var(--sx) 10px 14px rgba(0, 0, 0, 0.5); transform: translateZ(10px) scale(1.12); }
+.mj-river .mj-tile.last { box-shadow: inset 0 0 0 2px var(--gold-1), 0 0 0 2px #ff5a5f, 0 3px 0 #9aa88f, 0 0 22px 6px rgba(255, 110, 100, 0.8), var(--sx) 10px 14px rgba(0, 0, 0, 0.5); transform: translateZ(10px) scale(1.12); }
 @keyframes river-in { from { opacity: 0; transform: var(--from, translateY(60px)) translateZ(120px) scale(1.7) rotate(-10deg); } }
 
 /* ------------------------------ 手牌：立体倾斜、动态高光与投影 ------------------------------ */
@@ -624,9 +624,9 @@
 .mj-hand-tile.live:hover { transform: translateY(-12px); }
 .mj-hand-tile.live:hover .mj-tile {
   box-shadow:
-    inset 0 0 0 1px rgba(160, 130, 70, 0.45),
+    inset 0 0 0 1px rgba(140, 136, 118, 0.55),
     inset 0 2px 2px rgba(255, 255, 255, 0.95),
-    0 2.5px 0 #f1e6ca, 0 3px 0 #cdbb8c, 0 6px 0 #19a071, 0 7.5px 0 #0a5a3e,
+    0 2.5px 0 #ece7d7, 0 3px 0 #c9c3ae, 0 6px 0 #9aa88f, 0 7.5px 0 #6b7a63,
     calc(var(--sx) * 1.6) 26px 26px rgba(0, 0, 0, 0.55),
     0 0 18px rgba(255, 236, 170, 0.35);
 }
@@ -636,7 +636,7 @@
 .mj-hand-tile.selected .mj-tile {
   box-shadow:
     inset 0 0 0 2px var(--gold-2),
-    0 2.5px 0 #f1e6ca, 0 3px 0 #cdbb8c, 0 6px 0 #19a071, 0 7.5px 0 #0a5a3e,
+    0 2.5px 0 #ece7d7, 0 3px 0 #c9c3ae, 0 6px 0 #9aa88f, 0 7.5px 0 #6b7a63,
     calc(var(--sx) * 2) 38px 30px rgba(0, 0, 0, 0.5),
     0 0 30px 8px rgba(255, 210, 110, 0.9);
 }
@@ -714,12 +714,12 @@
 .mj3-seat { position: absolute; left: 400px; top: 400px; width: 0; height: 0; transform-style: preserve-3d; }
 
 /* ------------------------------ 3D 牌 ------------------------------ */
-.t3 { position: absolute; left: 0; top: 0; width: 38px; height: 52px; transform-style: preserve-3d; --d: 22px; --ivory: #fbf5e2; --jade: #19a071; }
+.t3 { position: absolute; left: 0; top: 0; width: 38px; height: 52px; transform-style: preserve-3d; --d: 22px; --ivory: #f8f5ea; --jade: #9aa88f; }
 .t3 .f, .mj3-console .f { position: absolute; display: block; }
 .t3.flat .top, .t3.down .top { inset: 0; transform: translateZ(var(--d)); border-radius: 5px; }
 .t3.flat .top {
-  background: linear-gradient(150deg, #ffffff 0%, #fbf5e2 45%, #eadfc2 100%);
-  box-shadow: inset 0 0 0 1px rgba(160, 130, 70, 0.45), inset 0 2px 2px rgba(255, 255, 255, 0.9), inset 0 -3px 4px rgba(150, 118, 56, 0.25);
+  background: linear-gradient(150deg, #ffffff 0%, #f8f5ea 45%, #e6e1d1 100%);
+  box-shadow: inset 0 0 0 1px rgba(140, 136, 118, 0.55), inset 0 2px 2px rgba(255, 255, 255, 0.9), inset 0 -3px 4px rgba(150, 118, 56, 0.25);
 }
 .t3.flat .top img { position: absolute; left: 10%; top: 6%; width: 80%; height: 88%; object-fit: contain; }
 .t3.down .top {
@@ -727,7 +727,7 @@
     radial-gradient(circle at 50% 46%, rgba(255, 244, 196, 0.5) 0 14%, rgba(255, 244, 196, 0) 15%),
     repeating-linear-gradient(45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 6px),
     repeating-linear-gradient(-45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 6px),
-    linear-gradient(150deg, #2cc496 0%, #149068 50%, #0a5a3e 100%);
+    linear-gradient(150deg, #b9c6ad 0%, #8a9a7f 50%, #6b7a63 100%);
   box-shadow: inset 0 0 0 1px rgba(255, 244, 196, 0.55), inset 0 0 0 3px rgba(8, 70, 48, 0.5);
 }
 .t3.flat .s, .t3.down .s { left: 0; top: 100%; width: 100%; height: var(--d); transform-origin: 50% 0; transform: rotateX(90deg); filter: brightness(0.9); }
@@ -751,14 +751,14 @@
 .t3.big.river.last::after { left: 11px; top: 14px; }
 .t3.stand { height: 22px; }
 .t3.stand .cap { inset: 0; transform: translateZ(52px); background: linear-gradient(to bottom, var(--jade) 0 42%, var(--ivory) 42%); border-radius: 3px; }
-.t3.stand .s { left: 0; top: 100%; width: 100%; height: 52px; transform-origin: 50% 0; transform: rotateX(90deg); background: linear-gradient(180deg, #eadfc2, #fbf5e2); border-radius: 4px; }
+.t3.stand .s { left: 0; top: 100%; width: 100%; height: 52px; transform-origin: 50% 0; transform: rotateX(90deg); background: linear-gradient(180deg, #e6e1d1, #f8f5ea); border-radius: 4px; }
 .t3.stand .n {
   left: 0; top: -52px; width: 100%; height: 52px; transform-origin: 50% 100%; transform: rotateX(-90deg); border-radius: 4px;
   background:
     radial-gradient(circle at 50% 50%, rgba(255, 244, 196, 0.5) 0 14%, rgba(255, 244, 196, 0) 15%),
     repeating-linear-gradient(45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 6px),
     repeating-linear-gradient(-45deg, rgba(255, 244, 196, 0.16) 0 1px, transparent 1px 6px),
-    linear-gradient(180deg, #2cc496 0%, #149068 50%, #0a5a3e 100%);
+    linear-gradient(180deg, #b9c6ad 0%, #8a9a7f 50%, #6b7a63 100%);
   box-shadow: inset 0 0 0 1px rgba(255, 244, 196, 0.5);
 }
 .t3.stand .e { left: 100%; top: 0; width: 52px; height: 100%; transform-origin: 0 50%; transform: rotateY(-90deg); background: linear-gradient(to bottom, var(--jade) 0 42%, var(--ivory) 42%); filter: brightness(0.8); }
